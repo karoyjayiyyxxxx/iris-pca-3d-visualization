@@ -17,3 +17,12 @@ This script:
 * NumPy
 * Matplotlib
 * Scikit-learn
+
+## 🚀 Usage
+
+```bash
+pip install -r requirements.txt
+python "no pattern/no_pattern.py"
+```
+
+A matplotlib window opens with the 3D scatter plot. You can drag to rotate it.
